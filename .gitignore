@@ -1,0 +1,22 @@
+# 构建、缓存及本地开发工具
+.build/
+build/
+DerivedData/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+.claude/
+.codex/
+.idea/
+.vscode/
+
+# 本机配置、凭据和签名文件
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.keychain*
+*.log
+scripts/claude-wrapper.sh
